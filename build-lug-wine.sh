@@ -38,6 +38,7 @@ patches=("10.2+_eac_fix"
          "winewayland-fullscreen-idle-inhibit"
          "winewayland-systray"
          "winewayland-disable-ime"
+         "default-to-wayland"
 )
 
 cleanup() {
