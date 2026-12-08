@@ -1,5 +1,7 @@
 # LUG-Wine
-Wine runners based on [TKG builds](https://github.com/Frogging-Family/wine-tkg-git) with LUG Community [patches](https://github.com/starcitizen-lug/patches) specifically for Star Citizen.
+Wine runners based on [TKG builds](https://github.com/Frogging-Family/wine-tkg-git) with LUG Community patches specifically for Star Citizen.
+
+The list of patches built into each release are linked in the [release notes](https://github.com/starcitizen-lug/lug-wine/releases). Patches are pulled from the LUG [patches repo](https://github.com/starcitizen-lug/patches).
 
 # Installation
 The easiest way to install these runners is with the [LUG Helper](https://github.com/starcitizen-lug/lug-helper).
