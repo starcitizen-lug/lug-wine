@@ -33,11 +33,13 @@ patches=("10.2+_eac_fix"
          "0002-wineopenxr_enable"
          "disable_syscall_dispatch"
          "systray-title"
+         "win32u-findwinevkcreateinfo"
          "winewayland-prefer-relative-pointer"
          "winewayland-guess-primary-output"
          "winewayland-fullscreen-idle-inhibit"
          "winewayland-systray"
          "winewayland-disable-ime"
+         "winewayland-focus-desktop"
          "default-to-wayland"
 )
 
