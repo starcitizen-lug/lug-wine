@@ -15,3 +15,7 @@ Standard Wine built for maximum compatibility.
 
 **lug-wine-tkg-staging-git**  
 Wine plus experimental staging patches.
+
+# How to Support
+
+To donate to the volunteers who maintain LUG Wine, see the **Sponsor this Project** section in the right sidebar.  
