@@ -18,4 +18,4 @@ Wine plus experimental staging patches.
 
 ## How to Support
 
-To donate to the volunteers who maintain LUG Wine, see the **Sponsor this Project** section in the right sidebar.  
+To donate to the volunteers who maintain LUG community resources, see the **Sponsor this Project** section in the right sidebar.
